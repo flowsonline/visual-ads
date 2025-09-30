@@ -1,0 +1,55 @@
+{
+  "timeline": {
+    "background": "#0B0F1A",
+    "tracks": [
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "image",
+              "src": "{{imageUrl}}",
+              "fit": "cover"
+            },
+            "start": 0,
+            "length": 8,
+            "effect": "zoomIn"
+          }
+        ]
+      },
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "title",
+              "text": "{{headline}}",
+              "style": "chunk",
+              "size": "x-small",
+              "color": "{{paletteColor}}"
+            },
+            "start": 0.5,
+            "length": 7.2,
+            "position": "bottom"
+          }
+        ]
+      },
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "audio",
+              "src": "{{audioUrl}}"
+            },
+            "start": 0,
+            "length": 8
+          }
+        ]
+      }
+    ]
+  },
+  "output": {
+    "format": "mp4",
+    "resolution": "sd",
+    "aspectRatio": "9:16",
+    "frames": 30
+  }
+}

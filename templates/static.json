@@ -1,0 +1,45 @@
+{
+  "timeline": {
+    "background": "#0B0F1A",
+    "tracks": [
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "title",
+              "text": "{{headline}}",
+              "style": "minimal",
+              "size": "small",
+              "color": "{{paletteColor}}",
+              "background": "#0B0F1A"
+            },
+            "start": 0,
+            "length": 5,
+            "scale": 1.0,
+            "position": "center"
+          }
+        ]
+      },
+      {
+        "clips": [
+          {
+            "asset": {
+              "type": "image",
+              "src": "{{logoUrl}}",
+              "fit": "contain"
+            },
+            "start": 0,
+            "length": 5,
+            "position": "topRight",
+            "scale": 0.25
+          }
+        ]
+      }
+    ]
+  },
+  "output": {
+    "format": "png",
+    "resolution": "sd",
+    "aspectRatio": "9:16"
+  }
+}
